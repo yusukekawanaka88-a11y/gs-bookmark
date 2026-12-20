@@ -1,0 +1,252 @@
+/* 共通設定 */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f7f7f7;
+    color: #222;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+a {
+    color: #333;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+h3 {
+    font-size: 16px;
+}
+
+section {
+    margin-top: 40px;
+}
+
+
+/* ヘッダー */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+
+/* 新規登録ボタン */
+.button {
+    background-color: #222;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.button:hover {
+    background-color: #444;
+    text-decoration: none;
+}
+
+
+/* カテゴリー一覧 */
+.folders {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 32px;
+}
+
+
+/* フォルダ */
+.folder {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    min-height: 120px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 0 12px 12px 12px;
+    padding: 20px;
+    transition: 0.2s;
+}
+
+
+/* フォルダ上部のタブ */
+.folder::before {
+    content: "";
+    position: absolute;
+    top: -13px;
+    left: -1px;
+    width: 40%;
+    height: 13px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-bottom: none;
+    border-radius: 8px 8px 0 0;
+}
+
+.folder:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-decoration: none;
+}
+
+.folder h3 {
+    margin: 0;
+}
+
+
+/* ブックマーク一覧 */
+.list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.list-header a {
+    font-size: 14px;
+    color: #666;
+}
+
+.bookmark {
+    background-color: white;
+    padding: 24px;
+    margin-bottom: 16px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    overflow-wrap: anywhere;
+}
+
+.bookmark h3 {
+    margin: 12px 0;
+    font-size: 18px;
+}
+
+.bookmark a {
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+.bookmark p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.bookmark .date {
+    color: #777;
+    font-size: 12px;
+    margin-bottom: 0;
+}
+
+
+/* カテゴリータグ */
+.tag {
+    display: inline-block;
+    background-color: #eee;
+    color: #555;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+
+/* 新規登録画面 */
+.entry {
+    max-width: 640px;
+}
+
+.panel {
+    background-color: white;
+    padding: 32px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+}
+
+.panel div {
+    margin-bottom: 24px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #222;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+
+    main {
+        padding: 24px 16px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .folders {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 28px 16px;
+    }
+
+    .folder {
+        min-height: 100px;
+        padding: 16px;
+    }
+
+    .panel {
+        padding: 20px;
+    }
+
+}
