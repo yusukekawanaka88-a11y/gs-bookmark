@@ -1,4 +1,10 @@
 /* 共通設定 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap');
+
+body {
+    font-family: 'Noto Sans JP', sans-serif;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -7,7 +13,7 @@ body {
     margin: 0;
     background-color: #f7f7f7;
     color: #222;
-    font-family: Arial, sans-serif;
+    font-family: 'Noto Sans JP', sans-serif;
 }
 
 main {
@@ -59,6 +65,7 @@ header {
     border-radius: 8px;
     font-size: 14px;
     white-space: nowrap;
+    font-family:'noto sans jp', sans-serif;
 }
 
 .button:hover {
@@ -112,6 +119,7 @@ header {
 
 .folder h3 {
     margin: 0;
+    font-family:'noto sans jp', sans-serif;
 }
 
 
@@ -139,22 +147,26 @@ header {
 .bookmark h3 {
     margin: 12px 0;
     font-size: 18px;
+    font-family:'noto sans jp', sans-serif;
 }
 
 .bookmark a {
     font-size: 14px;
     text-decoration: underline;
+    font-family:'noto sans jp', sans-serif;
 }
 
 .bookmark p {
     font-size: 14px;
     line-height: 1.6;
+    font-family:'noto sans jp', sans-serif;
 }
 
 .bookmark .date {
     color: #777;
     font-size: 12px;
     margin-bottom: 0;
+    font-family:'noto sans jp', sans-serif;
 }
 
 
@@ -202,10 +214,12 @@ select {
     background-color: white;
     font-size: 16px;
     font-family: inherit;
+    font-family:'noto sans jp', sans-serif;
 }
 
 textarea {
     resize: vertical;
+    font-family:'noto sans jp', sans-serif;
 }
 
 button {
