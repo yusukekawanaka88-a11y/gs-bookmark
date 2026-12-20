@@ -8,7 +8,7 @@
 - PHPとMySQLを使用し、登録したデータをデータベースに保存しています。
 
 ## ③アプリのデプロイURL
-（公開したURLを記入）
+https://kawanaka-gs.sakura.ne.jp/gs-bookmark/bk_php/
 
 ## ④アプリのログイン用IDまたはPassword（ある場合）
 - なし（ログイン機能未実装）
