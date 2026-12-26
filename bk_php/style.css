@@ -1,9 +1,8 @@
-/* 共通設定 */
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap');
+/* ========================================
+   共通設定
+======================================== */
 
-body {
-    font-family: 'Noto Sans JP', sans-serif;
-}
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap');
 
 * {
     box-sizing: border-box;
@@ -47,8 +46,18 @@ section {
     margin-top: 40px;
 }
 
+input,
+textarea,
+select,
+button {
+    font-family: inherit;
+}
 
-/* ヘッダー */
+
+/* ========================================
+   ヘッダー
+======================================== */
+
 header {
     display: flex;
     justify-content: space-between;
@@ -57,15 +66,16 @@ header {
 }
 
 
-/* 新規登録ボタン */
+/* 新規登録・全て表示ボタン */
+
 .button {
+    display: inline-block;
     background-color: #222;
-    color: white;
+    color: #fff;
     padding: 12px 20px;
     border-radius: 8px;
     font-size: 14px;
     white-space: nowrap;
-    font-family:'noto sans jp', sans-serif;
 }
 
 .button:hover {
@@ -74,7 +84,10 @@ header {
 }
 
 
-/* カテゴリー一覧 */
+/* ========================================
+   カテゴリー一覧
+======================================== */
+
 .folders {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -84,12 +97,13 @@ header {
 
 
 /* フォルダ */
+
 .folder {
     position: relative;
     display: flex;
     align-items: flex-end;
     min-height: 120px;
-    background-color: white;
+    background-color: #fff;
     border: 1px solid #ccc;
     border-radius: 0 12px 12px 12px;
     padding: 20px;
@@ -98,6 +112,7 @@ header {
 
 
 /* フォルダ上部のタブ */
+
 .folder::before {
     content: "";
     position: absolute;
@@ -105,7 +120,7 @@ header {
     left: -1px;
     width: 40%;
     height: 13px;
-    background-color: white;
+    background-color: #fff;
     border: 1px solid #ccc;
     border-bottom: none;
     border-radius: 8px 8px 0 0;
@@ -119,11 +134,13 @@ header {
 
 .folder h3 {
     margin: 0;
-    font-family:'noto sans jp', sans-serif;
 }
 
 
-/* ブックマーク一覧 */
+/* ========================================
+   ブックマーク一覧
+======================================== */
+
 .list-header {
     display: flex;
     justify-content: space-between;
@@ -132,11 +149,14 @@ header {
 
 .list-header a {
     font-size: 14px;
-    color: #666;
+}
+
+.list-header .button {
+    color: #fff;
 }
 
 .bookmark {
-    background-color: white;
+    background-color: #fff;
     padding: 24px;
     margin-bottom: 16px;
     border: 1px solid #ddd;
@@ -147,47 +167,115 @@ header {
 .bookmark h3 {
     margin: 12px 0;
     font-size: 18px;
-    font-family:'noto sans jp', sans-serif;
 }
 
 .bookmark a {
     font-size: 14px;
     text-decoration: underline;
-    font-family:'noto sans jp', sans-serif;
 }
 
 .bookmark p {
     font-size: 14px;
     line-height: 1.6;
-    font-family:'noto sans jp', sans-serif;
 }
 
 .bookmark .date {
     color: #777;
     font-size: 12px;
     margin-bottom: 0;
-    font-family:'noto sans jp', sans-serif;
 }
 
 
 /* カテゴリータグ */
+
 .tag {
     display: inline-block;
     background-color: #eee;
     color: #555;
-    padding: 5px 12px;
+    padding: 4px 12px;
     border-radius: 6px;
     font-size: 12px;
 }
 
 
-/* 新規登録画面 */
-.entry {
+/* ========================================
+   詳細・削除ボタン
+======================================== */
+
+/* ボタンの配置 */
+
+.bookmark-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.bookmark-actions form {
+    margin: 0;
+    padding: 0;
+}
+
+
+/* ボタンの共通設定 */
+
+.bookmark-actions .detail,
+.bookmark-actions .delete {
+    display: inline-block;
+    width: auto;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+
+/* 削除ボタン */
+
+.bookmark-actions .delete {
+    background-color: #fff;
+    color: #dc2626;
+    border: 1px solid #dc2626;
+}
+
+.bookmark-actions .delete:hover {
+    background-color: #fef2f2;
+}
+
+
+/* 詳細ボタン */
+
+.bookmark-actions .detail {
+    background-color: #2563eb;
+    color: #fff;
+    border: 1px solid #2563eb;
+}
+
+.bookmark-actions .detail:hover {
+    background-color: #1d4ed8;
+    text-decoration: none;
+}
+
+
+/* ========================================
+   新規登録画面・詳細画面の共通設定
+======================================== */
+
+.entry,
+.detail-page {
     max-width: 640px;
 }
 
-.panel {
-    background-color: white;
+.panel,
+.detail-form {
+    background-color: #fff;
     padding: 32px;
     border-radius: 12px;
     border: 1px solid #ddd;
@@ -197,12 +285,19 @@ header {
     margin-bottom: 24px;
 }
 
+
+/* ラベル */
+
 label {
     display: block;
     margin-bottom: 8px;
     font-size: 14px;
-    font-weight: bold;
+    font-weight: 600;
+    color: #333;
 }
+
+
+/* 入力欄 */
 
 input,
 textarea,
@@ -211,26 +306,43 @@ select {
     padding: 12px;
     border: 1px solid #ccc;
     border-radius: 8px;
-    background-color: white;
+    background-color: #fff;
+    color: #222;
     font-size: 16px;
-    font-family: inherit;
-    font-family:'noto sans jp', sans-serif;
 }
 
-textarea {
-    resize: vertical;
-    font-family:'noto sans jp', sans-serif;
+
+/* 入力欄を選択したとき */
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #555;
+    outline: 2px solid #ddd;
 }
+
+
+/* コメント欄 */
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+
+/* 登録・更新ボタン */
 
 button {
     width: 100%;
-    padding: 14px;
+    padding: 14px 16px;
     background-color: #222;
-    color: white;
+    color: #fff;
     border: none;
     border-radius: 8px;
     font-size: 16px;
+    font-weight: 500;
     cursor: pointer;
+    transition: background-color 0.2s;
 }
 
 button:hover {
@@ -238,85 +350,19 @@ button:hover {
 }
 
 
-/* 詳細・削除ボタンの共通設定 */
-.detail,
-.delete {
-    display: inline-block;
-    padding: 8px 16px;
-    border-radius: 4px;
-    font-size: 14px;
-    font-family: inherit;
-    font-weight: 500;
-    text-decoration: none;
-    cursor: pointer;
-    line-height: 1.5;
-    transition: background-color 0.2s;
-}
+/* ========================================
+   詳細画面
+======================================== */
 
-/* 詳細ボタン */
-.detail {
-    background-color: #f3f4f6;
-    color: #374151;
-    border: 1px solid #d1d5db;
-}
-
-.detail:hover {
-    background-color: #e5e7eb;
-}
-
-/* 削除ボタン */
-.delete {
-    background-color: #ffffff;
-    color: #dc2626;
-    border: 1px solid #dc2626;
-}
-
-.delete:hover {
-    background-color: #fef2f2;
-}
-
-/* スマートフォン対応 */
-@media (max-width: 600px) {
-
-    main {
-        padding: 24px 16px;
-    }
-
-    h1 {
-        font-size: 22px;
-    }
-
-    .folders {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 28px 16px;
-    }
-
-    .folder {
-        min-height: 100px;
-        padding: 16px;
-    }
-
-    .panel {
-        padding: 20px;
-    }
-
-}
-/* 詳細画面全体 */
-.detail-page {
-    max-width: 640px;
-    margin: 48px auto;
-    padding: 0 24px;
-}
-
-/* ページタイトル */
 .detail-page h1 {
+    margin: 24px 0;
     font-size: 28px;
     font-weight: 700;
-    color: #222;
-    margin: 24px 0;
 }
 
+
 /* 一覧に戻るリンク */
+
 .back-link {
     color: #666;
     font-size: 14px;
@@ -327,81 +373,59 @@ button:hover {
     text-decoration: underline;
 }
 
+
 /* 編集フォーム */
+
 .detail-form {
     display: flex;
     flex-direction: column;
-    padding: 32px;
-    background-color: #fff;
-    border: 1px solid #ddd;
-    border-radius: 12px;
 }
 
-/* ラベル */
-.detail-form label {
-    font-size: 14px;
-    font-weight: 600;
-    color: #333;
-    margin-bottom: 8px;
-}
-
-/* 入力欄 */
-.detail-form input,
+.detail-form input:not([type="hidden"]),
 .detail-form select,
 .detail-form textarea {
-    width: 100%;
-    padding: 12px;
     margin-bottom: 24px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    background-color: #fff;
-    font-size: 14px;
-    font-family: inherit;
-    color: #222;
-    box-sizing: border-box;
 }
 
-/* コメント欄 */
-.detail-form textarea {
-    min-height: 120px;
-    resize: vertical;
-}
-
-/* 入力欄を選択したとき */
-.detail-form input:focus,
-.detail-form select:focus,
-.detail-form textarea:focus {
-    border-color: #555;
-    outline: 2px solid #ddd;
-}
 
 /* 更新ボタン */
+
 .update-btn {
-    width: 100%;
-    padding: 14px 16px;
-    background-color: #222;
-    color: #fff;
-    border: none;
-    border-radius: 8px;
     font-size: 14px;
-    font-family: inherit;
-    font-weight: 500;
-    cursor: pointer;
-    transition: background-color 0.2s;
 }
 
-.update-btn:hover {
-    background-color: #444;
-}
 
-/* スマートフォン対応 */
+/* ========================================
+   スマートフォン対応
+======================================== */
+
 @media screen and (max-width: 600px) {
-    .detail-page {
-        margin: 24px auto;
-        padding: 0 16px;
+
+    main {
+        padding: 24px 16px;
     }
 
+    h1,
+    .detail-page h1 {
+        font-size: 22px;
+    }
+
+    .folders {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 16px;
+    }
+
+    .folder {
+        min-height: 100px;
+        padding: 16px;
+    }
+
+    .panel,
     .detail-form {
-        padding: 24px;
+        padding: 20px;
+    }
+
+    .bookmark {
+        padding: 20px;
     }
 }
