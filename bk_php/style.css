@@ -301,3 +301,107 @@ button:hover {
     }
 
 }
+/* 詳細画面全体 */
+.detail-page {
+    max-width: 640px;
+    margin: 48px auto;
+    padding: 0 24px;
+}
+
+/* ページタイトル */
+.detail-page h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #222;
+    margin: 24px 0;
+}
+
+/* 一覧に戻るリンク */
+.back-link {
+    color: #666;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* 編集フォーム */
+.detail-form {
+    display: flex;
+    flex-direction: column;
+    padding: 32px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+}
+
+/* ラベル */
+.detail-form label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+/* 入力欄 */
+.detail-form input,
+.detail-form select,
+.detail-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 24px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #fff;
+    font-size: 14px;
+    font-family: inherit;
+    color: #222;
+    box-sizing: border-box;
+}
+
+/* コメント欄 */
+.detail-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* 入力欄を選択したとき */
+.detail-form input:focus,
+.detail-form select:focus,
+.detail-form textarea:focus {
+    border-color: #555;
+    outline: 2px solid #ddd;
+}
+
+/* 更新ボタン */
+.update-btn {
+    width: 100%;
+    padding: 14px 16px;
+    background-color: #222;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.update-btn:hover {
+    background-color: #444;
+}
+
+/* スマートフォン対応 */
+@media screen and (max-width: 600px) {
+    .detail-page {
+        margin: 24px auto;
+        padding: 0 16px;
+    }
+
+    .detail-form {
+        padding: 24px;
+    }
+}
