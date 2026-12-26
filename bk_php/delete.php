@@ -1,3 +1,4 @@
+<?php
 //POSTからID取得
 $id = $_POST['id'] ?? '';
 
@@ -17,3 +18,4 @@ if ($stmt->execute()===false) {
     header("Location: index.php");
     exit();
 }
+?>
