@@ -50,6 +50,13 @@ require_once('select.php');
                     <p>カテゴリー：<?= h($result['category']) ?></p>
                     <p>コメント：<?= h($result['comment']) ?></p>
                     <p>登録日：<?= h($result['date']) ?></p>
+                    <a href="detail.php?id=<?= h($result['id']) ?>" class="detail">詳細</a>
+                    <td>
+                        <form action="delete.php" method="POST">
+                            <input type="hidden" name="id" value="<?= h($result['id']) ?>">
+                            <button type="submit" class="delete">削除</button>
+                        </form>
+                    </td>
                 </div>
             <?php } ?>
         </section>
